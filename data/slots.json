@@ -1,0 +1,182 @@
+{
+ "cat-women-children": {
+  "src": "/img/slots/cat-women-children.webp",
+  "s": 1,
+  "x": 0,
+  "y": 10.013020833333334
+ },
+ "adv-1": {
+  "src": "/img/slots/adv-1.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "cat-financial": {
+  "src": "/img/slots/cat-financial.webp",
+  "s": 1,
+  "x": 0,
+  "y": 15.390625
+ },
+ "cat-other": {
+  "src": "/img/slots/cat-other.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "poster-2": {
+  "src": "/img/slots/poster-2.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "poster-3": {
+  "src": "/img/slots/poster-3.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "adv-2": {
+  "src": "/img/slots/adv-2.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "brand-i4c": {
+  "src": "/img/slots/brand-i4c.webp",
+  "s": 1.315941990029286,
+  "x": 0,
+  "y": -2.80158710730457
+ },
+ "brand-amrit": {
+  "src": "/img/slots/brand-amrit.webp",
+  "s": 1.456544239616456,
+  "x": 0,
+  "y": 2.866356049751846
+ },
+ "brand-i4c-wordmark": {
+  "src": "/img/slots/brand-i4c-wordmark.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "plat-fb": {
+  "src": "/img/slots/plat-fb.webp",
+  "s": 1.385080888732688,
+  "x": 4.809392538247776,
+  "y": -3.607868117868027
+ },
+ "plat-ig": {
+  "src": "/img/slots/plat-ig.webp",
+  "s": 2.1967674518724962,
+  "x": 0.2950716014885586,
+  "y": 6.234089632250672
+ },
+ "plat-x": {
+  "src": "/img/slots/plat-x.webp",
+  "s": 1.2927634320265595,
+  "x": 2.1616474555195833,
+  "y": 1.3642613617695476
+ },
+ "plat-yt": {
+  "src": "/img/slots/plat-yt.webp",
+  "s": 1.300525255076825,
+  "x": 1.755540850732019,
+  "y": 9.104306926887128
+ },
+ "plat-wa": {
+  "src": "/img/slots/plat-wa.webp",
+  "s": 1.2474766888886448,
+  "x": 1.5436403773709326,
+  "y": -1.956595754027969
+ },
+ "plat-tg": {
+  "src": "/img/slots/plat-tg.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "social-x": {
+  "src": "/img/slots/social-x.webp",
+  "s": 1.2559402321283342,
+  "x": -0.9271153316084675,
+  "y": 0
+ },
+ "social-facebook": {
+  "src": "/img/slots/social-facebook.webp",
+  "s": 1.2588611513089145,
+  "x": 0.9223576605302899,
+  "y": 4.730481939904422
+ },
+ "social-youtube": {
+  "src": "/img/slots/social-youtube.webp",
+  "s": 1.2702606789244772,
+  "x": 0.3036189805237228,
+  "y": -0.7873073955634968
+ },
+ "social-instagram": {
+  "src": "/img/slots/social-instagram.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "social-linkedin": {
+  "src": "/img/slots/social-linkedin.webp",
+  "s": 1.838780185693002,
+  "x": 0.9273778474483683,
+  "y": 3.6310887493792188
+ },
+ "logo-cyber-dost-b": {
+  "src": "/img/slots/logo-cyber-dost-b.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-cytrain-b": {
+  "src": "/img/slots/logo-cytrain-b.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-isea-b": {
+  "src": "/img/slots/logo-isea-b.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-isea": {
+  "src": "/img/slots/logo-isea.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-karmayogi": {
+  "src": "/img/slots/logo-karmayogi.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-cytrain": {
+  "src": "/img/slots/logo-cytrain.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-cert-in-b": {
+  "src": "/img/slots/logo-cert-in-b.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-india-gov-b": {
+  "src": "/img/slots/logo-india-gov-b.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ },
+ "logo-cyber-dost": {
+  "src": "/img/slots/logo-cyber-dost.webp",
+  "s": 1,
+  "x": 0,
+  "y": 0
+ }
+}

@@ -1,0 +1,80 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   Motion — every animation the portal uses, and the reduced-motion escape.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+@theme {
+  --animate-ticker: ticker 38s linear infinite;
+  --animate-logo-track: ticker 46s linear infinite;
+  --animate-fab-in: fab-in 0.42s cubic-bezier(0.2, 0.8, 0.3, 1.2);
+  --animate-fab-pulse: fab-pulse 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  --animate-reveal-up: reveal-up 0.58s cubic-bezier(0.22, 0.9, 0.3, 1) both;
+  --animate-step-in: step-in 0.22s ease-out both;
+  --animate-pop-in: pop-in 0.26s cubic-bezier(0.2, 0.8, 0.3, 1.2) both;
+  --animate-check-draw: check-draw 0.24s ease-out 0.06s both;
+
+  --ease-out-quint: cubic-bezier(0.28, 0.84, 0.42, 1);
+  --ease-spring: cubic-bezier(0.2, 0.8, 0.3, 1.2);
+}
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@keyframes fab-in {
+  0% { transform: scale(0.72); }
+  60% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fab-pulse {
+  0% { box-shadow: 0 0 0 0 rgb(28 63 148 / 0.34); }
+  70% { box-shadow: 0 0 0 16px rgb(28 63 148 / 0); }
+  100% { box-shadow: 0 0 0 0 rgb(28 63 148 / 0); }
+}
+
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes step-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.55); opacity: 0; }
+  60% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes check-draw {
+  from { stroke-dashoffset: 22; }
+  to { stroke-dashoffset: 0; }
+}
+
+/* Marquee tracks pause on hover and when explicitly paused. */
+[data-ticker-track] { animation: var(--animate-ticker); }
+[data-ticker-track][data-paused='1'],
+[data-ticker-track]:hover { animation-play-state: paused; }
+[data-logo-track] { animation: var(--animate-logo-track); }
+[data-logo-track]:hover { animation-play-state: paused; }
+
+[data-fab] { animation: var(--animate-fab-in); }
+[data-fab-ring] { animation: var(--animate-fab-pulse); }
+[data-step-panel] { animation: var(--animate-step-in); }
+[data-check-wrap] { display: inline-flex; animation: var(--animate-pop-in); }
+[data-check] { stroke-dasharray: 22; animation: var(--animate-check-draw); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  [data-ticker-track],
+  [data-logo-track] { animation-play-state: paused; }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation: none !important;
+  }
+}

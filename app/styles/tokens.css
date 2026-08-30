@@ -1,0 +1,382 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   NCRP Design System — tokens
+   ───────────────────────────────────────────────────────────────────────
+   Architecture follows AlignUI: raw colour scales (0–950) at the bottom,
+   semantic aliases on top, and nothing in a component may reach past the
+   semantic layer. Palette is the portal's own — Ashoka blue and the MHA
+   alert red — expanded into full scales rather than replaced.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+@theme {
+  /* ── Fonts ───────────────────────────────────────────────────────── */
+  --font-sans: var(--font-noto-sans), 'Noto Sans', system-ui, sans-serif;
+  --font-deva: var(--font-noto-deva), 'Noto Sans Devanagari', sans-serif;
+  --font-mono: var(--font-plex-mono), 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* ── Raw colour scales ───────────────────────────────────────────── */
+
+  /* neutral — the portal's ink-to-surface ramp */
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-50: #F5F7FA;
+  --color-neutral-100: #F2F5F8;
+  --color-neutral-200: #E1E4EA;
+  --color-neutral-300: #CFD5E2;
+  --color-neutral-400: #99A0AE;
+  --color-neutral-500: #717784;
+  --color-neutral-600: #6B7488;
+  --color-neutral-700: #525866;
+  --color-neutral-800: #28324A;
+  --color-neutral-900: #101828;
+  --color-neutral-950: #0E121B;
+  /* primary */
+  --color-primary-0: #FCFDFF;
+  --color-primary-50: #F5F8FE;
+  --color-primary-100: #EBF2FC;
+  --color-primary-200: #A9C6EC;
+  --color-primary-300: #6394D8;
+  --color-primary-400: #1B5FC1;
+  --color-primary-500: #1C3F94;
+  --color-primary-600: #16337A;
+  --color-primary-700: #0D2665;
+  --color-primary-800: #061A51;
+  --color-primary-900: #010E3E;
+  --color-primary-950: #000834;
+
+  /* error */
+  --color-error-0: #FFFCFC;
+  --color-error-50: #FDECEC;
+  --color-error-100: #FAD7D7;
+  --color-error-200: #F3AEAD;
+  --color-error-300: #E88384;
+  --color-error-400: #D9565A;
+  --color-error-500: #C8102E;
+  --color-error-600: #A50D25;
+  --color-error-700: #880017;
+  --color-error-800: #6B0009;
+  --color-error-900: #500000;
+  --color-error-950: #430000;
+
+  /* success */
+  --color-success-0: #FCFEFD;
+  --color-success-50: #EFF9F1;
+  --color-success-100: #DEF4E3;
+  --color-success-200: #B9E7C4;
+  --color-success-300: #8AD49F;
+  --color-success-400: #50B773;
+  --color-success-500: #1F9D55;
+  --color-success-600: #00813F;
+  --color-success-700: #00652C;
+  --color-success-800: #004D1E;
+  --color-success-900: #003512;
+  --color-success-950: #00260A;
+
+  /* warning */
+  --color-warning-0: #FFFDFC;
+  --color-warning-50: #FEF4ED;
+  --color-warning-100: #FFE8D9;
+  --color-warning-200: #FCCEB0;
+  --color-warning-300: #F2AD7E;
+  --color-warning-400: #DC8542;
+  --color-warning-500: #C2660A;
+  --color-warning-600: #A34E00;
+  --color-warning-700: #823900;
+  --color-warning-800: #642900;
+  --color-warning-900: #471A00;
+  --color-warning-950: #341000;
+
+  /* information */
+  --color-information-0: #FCFDFF;
+  --color-information-50: #EDF4FF;
+  --color-information-100: #DAEAFF;
+  --color-information-200: #B1D1FF;
+  --color-information-300: #80B0F8;
+  --color-information-400: #4683E0;
+  --color-information-500: #1B5FC1;
+  --color-information-600: #054AA5;
+  --color-information-700: #003785;
+  --color-information-800: #002867;
+  --color-information-900: #001A4A;
+  --color-information-950: #001036;
+
+  /* feature */
+  --color-feature-0: #FDFDFF;
+  --color-feature-50: #F3F3FF;
+  --color-feature-100: #E7E6FF;
+  --color-feature-200: #CCC7FF;
+  --color-feature-300: #AEA0FF;
+  --color-feature-400: #896BFF;
+  --color-feature-500: #6E3FF3;
+  --color-feature-600: #5A25D2;
+  --color-feature-700: #460FAB;
+  --color-feature-800: #340486;
+  --color-feature-900: #230061;
+  --color-feature-950: #180048;
+
+  /* away */
+  --color-away-0: #FFFEFC;
+  --color-away-50: #FCF9EE;
+  --color-away-100: #F9F3DB;
+  --color-away-200: #F1E4B2;
+  --color-away-300: #E6D081;
+  --color-away-400: #D4B745;
+  --color-away-500: #C2A20A;
+  --color-away-600: #A08200;
+  --color-away-700: #7E6500;
+  --color-away-800: #614C00;
+  --color-away-900: #453500;
+  --color-away-950: #312500;
+  /* alpha — focus rings, overlays, hairlines on colour */
+  --color-primary-alpha-10: #1C3F941a;
+  --color-primary-alpha-16: #1C3F9429;
+  --color-primary-alpha-24: #1C3F943d;
+  --color-error-alpha-10: #C8102E1a;
+  --color-error-alpha-16: #C8102E29;
+  --color-neutral-alpha-10: #7177841a;
+  --color-neutral-alpha-16: #71778429;
+  --color-neutral-alpha-24: #7177843d;
+  --color-white-alpha-16: #ffffff29;
+  --color-white-alpha-24: #ffffff3d;
+  --color-white-alpha-35: #ffffff59;
+  --color-black-alpha-08: #0E121B14;
+  --color-static-white: #FFFFFF;
+  --color-static-black: #0E121B;
+  --color-overlay: #1018288c;
+
+  /* ── Semantic aliases ────────────────────────────────────────────────
+     Components use only these. Each maps to a step above, so a palette
+     change never means touching a component.                            */
+
+  /* surfaces */
+  --color-bg-white-0: var(--color-neutral-0);
+  --color-bg-weak-25: #FBFCFD;
+  --color-bg-weak-50: var(--color-neutral-50);
+  --color-bg-soft-100: var(--color-neutral-100);
+  --color-bg-soft-200: var(--color-neutral-200);
+  --color-bg-sub-300: var(--color-neutral-300);
+  --color-bg-surface-800: var(--color-neutral-800);
+  --color-bg-strong-950: var(--color-neutral-950);
+
+  /* text */
+  --color-text-strong-950: var(--color-neutral-950);
+  --color-text-heading-900: var(--color-neutral-900);
+  --color-text-label-800: var(--color-neutral-800);
+  --color-text-sub-600: var(--color-neutral-600);
+  --color-text-soft-400: var(--color-neutral-400);
+  --color-text-disabled-300: var(--color-neutral-300);
+  --color-text-white-0: var(--color-neutral-0);
+
+  /* strokes */
+  --color-stroke-white-0: var(--color-neutral-0);
+  --color-stroke-soft-100: var(--color-neutral-100);
+  --color-stroke-soft-200: var(--color-neutral-200);
+  --color-stroke-sub-300: var(--color-neutral-300);
+  --color-stroke-strong-950: var(--color-neutral-950);
+
+  /* brand — "primary" is the Ashoka blue the portal is built on */
+  --color-primary-lighter: var(--color-primary-100);
+  --color-primary-light: var(--color-primary-200);
+  --color-primary-base: var(--color-primary-500);
+  --color-primary-dark: var(--color-primary-600);
+  --color-primary-darker: var(--color-primary-700);
+  /* the utility strip / link blue, one step lighter than the brand */
+  --color-primary-strip: var(--color-primary-400);
+
+  /* state colours */
+  --color-error-lighter: var(--color-error-50);
+  --color-error-light: var(--color-error-200);
+  --color-error-base: var(--color-error-500);
+  --color-error-dark: var(--color-error-600);
+  --color-error-darker: var(--color-error-700);
+
+  --color-success-lighter: var(--color-success-50);
+  --color-success-light: var(--color-success-200);
+  --color-success-base: var(--color-success-500);
+  --color-success-dark: var(--color-success-600);
+  --color-success-darker: var(--color-success-700);
+
+  --color-warning-lighter: var(--color-warning-50);
+  --color-warning-light: var(--color-warning-200);
+  --color-warning-base: var(--color-warning-500);
+  --color-warning-dark: var(--color-warning-600);
+  --color-warning-darker: var(--color-warning-700);
+
+  --color-information-lighter: var(--color-information-50);
+  --color-information-light: var(--color-information-200);
+  --color-information-base: var(--color-information-500);
+  --color-information-dark: var(--color-information-600);
+  --color-information-darker: var(--color-information-700);
+
+  --color-feature-lighter: var(--color-feature-50);
+  --color-feature-light: var(--color-feature-200);
+  --color-feature-base: var(--color-feature-500);
+  --color-feature-dark: var(--color-feature-600);
+  --color-feature-darker: var(--color-feature-700);
+
+  --color-away-lighter: var(--color-away-50);
+  --color-away-light: var(--color-away-200);
+  --color-away-base: var(--color-away-500);
+  --color-away-dark: var(--color-away-600);
+  --color-away-darker: var(--color-away-700);
+
+  --color-faded-lighter: var(--color-neutral-100);
+  --color-faded-light: var(--color-neutral-200);
+  --color-faded-base: var(--color-neutral-500);
+  --color-faded-dark: var(--color-neutral-700);
+  --color-faded-darker: var(--color-neutral-800);
+
+  /* ── Typography ──────────────────────────────────────────────────────
+     Four families of scale. Titles for page and hero copy, labels for
+     anything that names a control, paragraphs for reading, subheadings
+     for uppercase eyebrows.                                             */
+
+  --text-title-h1: 3.5rem;          /* 56 */
+  --text-title-h1--line-height: 4rem;
+  --text-title-h1--letter-spacing: -0.02em;
+  --text-title-h1--font-weight: 600;
+
+  --text-title-h2: 3rem;            /* 48 */
+  --text-title-h2--line-height: 3.5rem;
+  --text-title-h2--letter-spacing: -0.02em;
+  --text-title-h2--font-weight: 600;
+
+  --text-title-h3: 2.5rem;          /* 40 */
+  --text-title-h3--line-height: 3rem;
+  --text-title-h3--letter-spacing: -0.02em;
+  --text-title-h3--font-weight: 600;
+
+  --text-title-h4: 2rem;            /* 32 */
+  --text-title-h4--line-height: 2.5rem;
+  --text-title-h4--letter-spacing: -0.02em;
+  --text-title-h4--font-weight: 600;
+
+  --text-title-h5: 1.5rem;          /* 24 */
+  --text-title-h5--line-height: 2rem;
+  --text-title-h5--letter-spacing: -0.02em;
+  --text-title-h5--font-weight: 600;
+
+  --text-title-h6: 1.25rem;         /* 20 */
+  --text-title-h6--line-height: 1.75rem;
+  --text-title-h6--letter-spacing: -0.02em;
+  --text-title-h6--font-weight: 600;
+
+  --text-label-xl: 1.5rem;          /* 24 */
+  --text-label-xl--line-height: 2rem;
+  --text-label-xl--letter-spacing: -0.025em;
+  --text-label-xl--font-weight: 500;
+
+  --text-label-lg: 1.125rem;        /* 18 */
+  --text-label-lg--line-height: 1.5rem;
+  --text-label-lg--letter-spacing: -0.015em;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-md: 1rem;            /* 16 */
+  --text-label-md--line-height: 1.5rem;
+  --text-label-md--letter-spacing: -0.011em;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 0.875rem;        /* 14 */
+  --text-label-sm--line-height: 1.25rem;
+  --text-label-sm--letter-spacing: -0.006em;
+  --text-label-sm--font-weight: 500;
+
+  --text-label-xs: 0.75rem;         /* 12 */
+  --text-label-xs--line-height: 1rem;
+  --text-label-xs--letter-spacing: 0em;
+  --text-label-xs--font-weight: 500;
+
+  --text-label-2xs: 0.6875rem;      /* 11 */
+  --text-label-2xs--line-height: 1rem;
+  --text-label-2xs--letter-spacing: 0em;
+  --text-label-2xs--font-weight: 500;
+
+  --text-paragraph-xl: 1.5rem;      /* 24 */
+  --text-paragraph-xl--line-height: 2rem;
+  --text-paragraph-xl--letter-spacing: -0.025em;
+  --text-paragraph-xl--font-weight: 400;
+
+  --text-paragraph-lg: 1.125rem;    /* 18 */
+  --text-paragraph-lg--line-height: 1.75rem;
+  --text-paragraph-lg--letter-spacing: -0.015em;
+  --text-paragraph-lg--font-weight: 400;
+
+  --text-paragraph-md: 1rem;        /* 16 */
+  --text-paragraph-md--line-height: 1.625rem;
+  --text-paragraph-md--letter-spacing: -0.011em;
+  --text-paragraph-md--font-weight: 400;
+
+  --text-paragraph-sm: 0.875rem;    /* 14 */
+  --text-paragraph-sm--line-height: 1.5rem;
+  --text-paragraph-sm--letter-spacing: -0.006em;
+  --text-paragraph-sm--font-weight: 400;
+
+  --text-paragraph-xs: 0.75rem;     /* 12 */
+  --text-paragraph-xs--line-height: 1.125rem;
+  --text-paragraph-xs--letter-spacing: 0em;
+  --text-paragraph-xs--font-weight: 400;
+
+  --text-subheading-md: 1rem;       /* 16 */
+  --text-subheading-md--line-height: 1.5rem;
+  --text-subheading-md--letter-spacing: 0.06em;
+  --text-subheading-md--font-weight: 600;
+
+  --text-subheading-sm: 0.875rem;   /* 14 */
+  --text-subheading-sm--line-height: 1.25rem;
+  --text-subheading-sm--letter-spacing: 0.06em;
+  --text-subheading-sm--font-weight: 600;
+
+  --text-subheading-xs: 0.75rem;    /* 12 */
+  --text-subheading-xs--line-height: 1rem;
+  --text-subheading-xs--letter-spacing: 0.08em;
+  --text-subheading-xs--font-weight: 600;
+
+  --text-subheading-2xs: 0.6875rem; /* 11 */
+  --text-subheading-2xs--line-height: 0.75rem;
+  --text-subheading-2xs--letter-spacing: 0.12em;
+  --text-subheading-2xs--font-weight: 500;
+
+  --text-doc-label: 1.125rem;       /* 18 — long-form reading */
+  --text-doc-label--line-height: 2rem;
+  --text-doc-label--letter-spacing: -0.015em;
+  --text-doc-label--font-weight: 500;
+
+  --text-doc-paragraph: 1.125rem;
+  --text-doc-paragraph--line-height: 2rem;
+  --text-doc-paragraph--letter-spacing: -0.015em;
+  --text-doc-paragraph--font-weight: 400;
+
+  /* ── Radius ──────────────────────────────────────────────────────────
+     Nested corners step down by 2: a 12 card holds 10 panels holding
+     8 controls. No pills except the assistant launcher.                 */
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-full: 999px;
+
+  /* ── Elevation ────────────────────────────────────────────────────────
+     Resting cards take a hairline. The deep shadows are only for things
+     floating over the page — menus, dropdowns, dialogs.                 */
+  --shadow-regular-xs: 0 1px 2px 0 #0E121B0d;
+  --shadow-regular-sm: 0 2px 4px 0 #0E121B0f;
+  --shadow-regular-md: 0 16px 32px -12px #0E121B1a;
+  --shadow-overlay: 0 16px 32px 0 #0B25451f, 0 2px 4px 0 #0B254514;
+  --shadow-dialog: 0 32px 64px -20px #0B25454d, 0 4px 12px 0 #0B25450f;
+  --shadow-card-hover: 0 2px 4px 0 #0000000d, 0 20px 40px -20px #00000038;
+  --shadow-fab: 0 16px 34px -12px #0B254570, 0 2px 6px 0 #0B254533;
+
+  /* Focus rings: a white gap, then the tinted ring — AlignUI's formula. */
+  --shadow-button-primary-focus: 0 0 0 2px var(--color-bg-white-0), 0 0 0 4px var(--color-primary-alpha-16);
+  --shadow-button-error-focus: 0 0 0 2px var(--color-bg-white-0), 0 0 0 4px var(--color-error-alpha-16);
+  --shadow-button-neutral-focus: 0 0 0 2px var(--color-bg-white-0), 0 0 0 4px var(--color-neutral-alpha-16);
+  --shadow-field-focus: 0 0 0 3px var(--color-primary-alpha-10);
+  --shadow-inset-pressed: inset 0 2px 4px 0 #00000029;
+
+  /* ── Layout ──────────────────────────────────────────────────────── */
+  --container-page: 1180px;   /* interior page column */
+  --container-shell: 1280px;  /* full-bleed shell — header, footer, home */
+  --container-form: 900px;    /* form and reading column */
+}
